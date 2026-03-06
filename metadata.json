@@ -1,0 +1,5 @@
+{
+  "name": "Event Caricature Studio",
+  "description": "Generate personalized caricatures and artwork for events like birthdays and work anniversaries using Gemini image generation.",
+  "requestFramePermissions": []
+}
